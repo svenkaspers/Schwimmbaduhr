@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Schwimmbaduhr" />
+  <title>Schwimmbaduhr</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="clock-wrap" aria-label="Schwimmbaduhr mit vier Zeigern">
+      <canvas id="clock" width="1200" height="1200"></canvas>
+    </section>
+
+    <section class="readout" aria-live="polite">
+      <div class="box"><span>Zeit</span><strong id="timeDisplay">00:00.0</strong></div>
+      <div class="box"><span>Intervall</span><strong id="intervalDisplay">00:30</strong></div>
+      <div class="box"><span>Runde</span><strong id="lapDisplay">0</strong></div>
+    </section>
+
+    <section class="controls">
+      <button id="resetBtn" class="secondary">Reset</button>
+      <button id="startBtn" class="start">Start</button>
+      <button id="stopBtn" class="stop">Stop</button>
+    </section>
+
+    <section class="interval-controls">
+      <button data-interval="15">15 s</button>
+      <button data-interval="30" class="active">30 s</button>
+      <button data-interval="45">45 s</button>
+      <button data-interval="60">60 s</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
